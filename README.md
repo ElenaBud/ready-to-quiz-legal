@@ -1,6 +1,6 @@
 # ready-to-quiz-legal
 
-Public Privacy Policy and Terms of Use for the Ready to Quiz app, served by GitHub Pages:
+Public Privacy Policy and Terms of Use (English, Spanish and Russian) for the Ready to Quiz app, served by GitHub Pages:
 https://elenabud.github.io/ready-to-quiz-legal/
 
 The source of truth is `composeApp/src/commonMain/composeResources/files/legal/` in the (private) mobile
