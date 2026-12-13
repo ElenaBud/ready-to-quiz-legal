@@ -39,7 +39,7 @@ Do not:
 
 ## Content
 
-The app, its design and its questions belong to me or to my licensors. Some images are used under third-party licences; their authors and licences are listed in the app. I give you a personal, non-transferable right to use the app for non-commercial purposes.
+The app, its design and its questions belong to me or to my licensors. Some images are used under third-party licences; their authors and licences are listed in the app (Profile → Credits and licences). Trademarks and the names of brands, films, books and games belong to their owners and are used only to identify them in quiz questions; the app is not affiliated with or endorsed by them. I give you a personal, non-transferable right to use the app for non-commercial purposes.
 
 I check the questions carefully, but they may contain mistakes. The app is for learning and fun and is not a source of professional advice. If you find a mistake, please report it in the app.
 

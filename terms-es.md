@@ -39,7 +39,7 @@ No está permitido:
 
 ## Contenido
 
-La aplicación, su diseño y sus preguntas me pertenecen a mí o a mis licenciantes. Algunas imágenes se usan con licencias de terceros; sus autores y licencias se indican en la aplicación. Te concedo un derecho personal e intransferible a usar la aplicación con fines no comerciales.
+La aplicación, su diseño y sus preguntas me pertenecen a mí o a mis licenciantes. Algunas imágenes se usan con licencias de terceros; sus autores y licencias se indican en la aplicación (Perfil (Profile) → Créditos y licencias (Credits and licences)). Las marcas y los nombres de marcas, películas, libros y juegos pertenecen a sus titulares y solo se usan para identificarlos en las preguntas del cuestionario; la aplicación no está afiliada a ellos ni cuenta con su respaldo. Te concedo un derecho personal e intransferible a usar la aplicación con fines no comerciales.
 
 Reviso las preguntas con cuidado, pero pueden contener errores. La aplicación sirve para aprender y divertirse y no es una fuente de asesoramiento profesional. Si encuentras un error, infórmame desde la aplicación.
 
