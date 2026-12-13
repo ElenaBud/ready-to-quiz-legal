@@ -64,6 +64,7 @@ Si vendo o transmito la aplicación a otra persona o empresa, los datos de tu cu
 - Tokens de sesión: hasta 30 días o hasta que cierres sesión.
 - Contadores de límite de solicitudes: se eliminan automáticamente en un plazo de 30 minutos.
 - Registros y trazas del servidor: hasta 30 días.
+- Copias de seguridad de la base de datos: hasta 7 días. Los datos de una cuenta eliminada desaparecen de ellas como máximo 7 días después de que se elimine la propia cuenta.
 - Informes de errores: hasta 12 meses.
 
 ## Tus derechos

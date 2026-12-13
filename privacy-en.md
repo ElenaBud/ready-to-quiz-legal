@@ -64,6 +64,7 @@ If I sell or transfer the app to another person or company, your account and lea
 - Sign-in tokens: up to 30 days, or until you sign out.
 - Request-limit counters: deleted automatically within 30 minutes.
 - Server logs and traces: up to 30 days.
+- Database backups: up to 7 days. Data of a deleted account disappears from them within 7 days after the account itself is deleted.
 - Error reports: up to 12 months.
 
 ## Your rights
