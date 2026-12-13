@@ -2,7 +2,7 @@
 
 Effective date: 13 December 2026
 
-Ready to Quiz is a quiz app for learning facts across many topics. The app is made by Elena Budagovskaia, an individual developer based in Spain ("I", "me"). I am the controller of the personal data described in this policy. Contact: budagovskayae@gmail.com.
+Ready to Quiz is a quiz app for learning facts across many topics. The app is made by an individual developer based in Spain ("I", "me"). I am the controller of the personal data described in this policy. Contact: readytoquiz.app@gmail.com.
 
 ## In short
 
@@ -72,7 +72,7 @@ Under the GDPR you have the right to access your data, correct it, delete it, re
 
 You can object at any time to processing based on my legitimate interest. I will then stop it unless I have compelling legitimate grounds or need the data to deal with legal claims.
 
-To use these rights, email budagovskayae@gmail.com, preferably from the email address of your account. If you cannot, I may ask for other information to confirm that it is you. I will reply within one month. For complex or numerous requests, this period may be extended by two more months; I will tell you why.
+To use these rights, email readytoquiz.app@gmail.com, preferably from the email address of your account. If you cannot, I may ask for other information to confirm that it is you. I will reply within one month. For complex or numerous requests, this period may be extended by two more months; I will tell you why.
 
 You can also file a complaint with the Spanish Data Protection Agency (AEPD, www.aepd.es) or with the data protection authority in your country.
 
@@ -94,4 +94,4 @@ If I change this policy, I will update the effective date above. I will tell you
 
 ## Contact
 
-Elena Budagovskaia, Spain. Email: budagovskayae@gmail.com
+Developer of Ready to Quiz (individual), Spain. Email: readytoquiz.app@gmail.com

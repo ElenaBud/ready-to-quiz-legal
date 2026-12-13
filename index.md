@@ -15,4 +15,4 @@ Documentos en español:
 - [Политика конфиденциальности](privacy-ru.md)
 - [Условия использования](terms-ru.md)
 
-Contact: budagovskayae@gmail.com
+Contact: readytoquiz.app@gmail.com

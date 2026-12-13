@@ -2,7 +2,7 @@
 
 Fecha de entrada en vigor: 13 de diciembre de 2026
 
-Estas condiciones son un acuerdo entre tú y Elena Budagovskaia, desarrolladora individual con domicilio en España («yo»), que ha creado la aplicación Ready to Quiz. Al crear una cuenta, aceptas estas condiciones. La Política de privacidad explica cómo trato tus datos.
+Estas condiciones son un acuerdo entre tú y quien desarrolla la aplicación Ready to Quiz, un particular con domicilio en España («yo»). Al crear una cuenta, aceptas estas condiciones. La Política de privacidad explica cómo trato tus datos.
 
 ## Quién puede usar la aplicación
 
@@ -57,4 +57,4 @@ Estas condiciones se rigen por la ley española. Si eres consumidor, también co
 
 ## Contacto
 
-Elena Budagovskaia, España. Email: budagovskayae@gmail.com
+Desarrollo de Ready to Quiz (particular), España. Email: readytoquiz.app@gmail.com

@@ -2,7 +2,7 @@
 
 Effective date: 13 December 2026
 
-These terms are an agreement between you and Elena Budagovskaia, an individual developer based in Spain ("I", "me"), who makes the Ready to Quiz app. By creating an account, you accept these terms. The Privacy Policy explains how I handle your data.
+These terms are an agreement between you and the developer of the Ready to Quiz app, an individual based in Spain ("I", "me"). By creating an account, you accept these terms. The Privacy Policy explains how I handle your data.
 
 ## Who can use the app
 
@@ -57,4 +57,4 @@ These terms are governed by the law of Spain. If you are a consumer, you also ke
 
 ## Contact
 
-Elena Budagovskaia, Spain. Email: budagovskayae@gmail.com
+Developer of Ready to Quiz (individual), Spain. Email: readytoquiz.app@gmail.com

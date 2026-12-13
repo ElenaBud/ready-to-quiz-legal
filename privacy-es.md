@@ -2,7 +2,7 @@
 
 Fecha de entrada en vigor: 13 de diciembre de 2026
 
-Ready to Quiz es una aplicación de preguntas para aprender datos sobre muchos temas. La aplicación la ha creado Elena Budagovskaia, desarrolladora individual con domicilio en España («yo»). Soy la responsable del tratamiento de los datos personales descritos en esta política. Contacto: budagovskayae@gmail.com.
+Ready to Quiz es una aplicación de preguntas para aprender datos sobre muchos temas. La aplicación la ha creado un particular con domicilio en España («yo»). Soy responsable del tratamiento de los datos personales descritos en esta política. Contacto: readytoquiz.app@gmail.com.
 
 ## En resumen
 
@@ -72,7 +72,7 @@ Según el RGPD, tienes derecho a acceder a tus datos, rectificarlos, suprimirlos
 
 Puedes oponerte en cualquier momento al tratamiento basado en mi interés legítimo. En ese caso dejaré de tratarlos, salvo que tenga motivos legítimos imperiosos o necesite los datos para la defensa frente a reclamaciones.
 
-Para ejercer estos derechos, escribe a budagovskayae@gmail.com, preferiblemente desde el email de tu cuenta. Si no puedes, es posible que te pida otra información para confirmar tu identidad. Responderé en el plazo de un mes. Si la solicitud es compleja o hay muchas solicitudes, el plazo puede ampliarse dos meses más; te explicaré el motivo.
+Para ejercer estos derechos, escribe a readytoquiz.app@gmail.com, preferiblemente desde el email de tu cuenta. Si no puedes, es posible que te pida otra información para confirmar tu identidad. Responderé en el plazo de un mes. Si la solicitud es compleja o hay muchas solicitudes, el plazo puede ampliarse dos meses más; te explicaré el motivo.
 
 También puedes presentar una reclamación ante la Agencia Española de Protección de Datos (AEPD, www.aepd.es) o ante la autoridad de protección de datos de tu país.
 
@@ -94,4 +94,4 @@ Si cambio esta política, actualizaré la fecha de entrada en vigor indicada arr
 
 ## Contacto
 
-Elena Budagovskaia, España. Email: budagovskayae@gmail.com
+Desarrollo de Ready to Quiz (particular), España. Email: readytoquiz.app@gmail.com
