@@ -7,7 +7,7 @@ Ready to Quiz es una aplicación de preguntas para aprender datos sobre muchos t
 ## En resumen
 
 - Para jugar necesitas una cuenta. Guardo tu email, tu nombre (si lo indicas), tu progreso de aprendizaje y tu historial de cuestionarios para que puedas usarlos en todos tus dispositivos.
-- La aplicación no tiene anuncios, analítica ni herramientas de seguimiento. No vendo tus datos ni los comparto con fines publicitarios.
+- La aplicación es gratuita. No tiene anuncios, compras dentro de la aplicación, analítica ni herramientas de seguimiento. No vendo tus datos ni los comparto con fines publicitarios.
 - Puedes eliminar tu cuenta en la aplicación o en la web. Tus datos se eliminan 30 días después.
 
 ## Qué datos recojo
@@ -15,8 +15,6 @@ Ready to Quiz es una aplicación de preguntas para aprender datos sobre muchos t
 Cuenta: email, contraseña (guardada solo como hash irreversible, nunca en texto claro), nombre visible si lo indicas, si tu email está confirmado, los temas que has elegido, las fechas de creación y modificación de la cuenta y los tokens técnicos que mantienen tu sesión iniciada. Para crear una cuenta debes indicar un email y una contraseña; sin ellos no puedo crear la cuenta. El nombre es opcional.
 
 Datos de aprendizaje: el progreso de cada pregunta (estado de aprendizaje y calendario de repaso, por ejemplo cuántas veces has visto la pregunta, cuántas veces seguidas has acertado y cuándo repasarla) y el historial de cuestionarios (qué preguntas has visto, cuándo y cuántas veces). Tus respuestas y puntuaciones en cada cuestionario se quedan en tu dispositivo.
-
-Suscripción: si compras Premium, guardo el plan, el estado, si se renueva automáticamente, las fechas de inicio y fin y el identificador del producto. También guardo un hash del token de compra que Google Play proporciona para confirmar el pago. Nunca recibo los datos de tu tarjeta ni otros datos de pago: los pagos los gestiona Google Play.
 
 Informes de errores: si informas de un error en una pregunta, recibo la pregunta, la respuesta correcta y el idioma de la aplicación. Los informes no están vinculados a tu cuenta. Se guardan en el servidor y me llegan por email.
 
@@ -32,9 +30,8 @@ La aplicación guarda en tu dispositivo el contenido, el progreso, el historial 
 
 ## Para qué uso tus datos
 
-- Para prestar el servicio: cuenta, cuestionarios, sincronización del progreso y Premium. Base jurídica: ejecución de un contrato (artículo 6.1.b del RGPD).
+- Para prestar el servicio: cuenta, cuestionarios y sincronización del progreso. Base jurídica: ejecución de un contrato (artículo 6.1.b del RGPD).
 - Para enviar emails del servicio: códigos de confirmación del email, restablecimiento de la contraseña, eliminación de la cuenta y avisos sobre cambios importantes en estos documentos. Base jurídica: ejecución de un contrato.
-- Para comprobar las compras y el estado de la suscripción con Google Play. Base jurídica: ejecución de un contrato.
 - Para mantener el servicio seguro, evitar abusos y corregir errores (límites de solicitudes, registros, trazas). Base jurídica: mi interés legítimo en un servicio fiable y seguro (artículo 6.1.f).
 - Para que puedas restaurar tu cuenta durante los 30 días posteriores a su eliminación. Base jurídica: mi interés legítimo en protegerte de una eliminación accidental o no autorizada.
 - Para corregir los errores en las preguntas de los que informes. Base jurídica: mi interés legítimo en ofrecer contenido correcto.
@@ -50,16 +47,18 @@ Estos proveedores tratan datos por encargo mío y solo siguiendo mis instruccion
 - Proveedor de envío de emails: envía los emails del servicio y los informes de errores.
 - Alojamiento de contenido multimedia: sirve las imágenes de los cuestionarios; como cualquier servidor web, ve tu dirección IP.
 
-Google Play (Google Ireland Limited) trata los pagos y las suscripciones como responsable independiente, conforme a la Política de privacidad de Google. Cuando te suscribes, la aplicación facilita a Google Play un identificador seudónimo de tu cuenta (no tu email) para vincular la compra a tu cuenta.
-
 Algunos proveedores pueden tratar datos fuera del Espacio Económico Europeo. En ese caso, la transferencia se basa en una decisión de adecuación de la UE (por ejemplo, el Marco de Privacidad de Datos UE-EE. UU.) o en las cláusulas contractuales tipo de la Comisión Europea. Puedes pedirme una copia de estas garantías.
 
 Puedo comunicar datos si la ley lo exige. No vendo ni alquilo datos personales.
 
+## Si la aplicación cambia de titular
+
+Si vendo o transmito la aplicación a otra persona o empresa, los datos de tu cuenta y de aprendizaje pasarán al nuevo titular junto con la aplicación. El nuevo titular será el responsable del tratamiento y solo podrá usar los datos para los fines descritos en esta política. Base jurídica: mi interés legítimo y el interés legítimo del nuevo titular en que el servicio continúe (artículo 6.1.f). Te avisaré por email con al menos 30 días de antelación a la transmisión, y podrás eliminar tu cuenta antes de que se produzca.
+
 ## Cuánto tiempo conservo los datos
 
-- Cuenta, progreso, historial de cuestionarios y datos de la suscripción: mientras exista tu cuenta.
-- Cuando solicitas la eliminación, la cuenta se desactiva de inmediato. Durante 30 días puedes restaurarla si su email estaba confirmado. Después, la cuenta se elimina junto con el progreso, el historial y los datos de la suscripción. Si la ley me obliga a conservar algunos datos durante más tiempo (por ejemplo, para atender una reclamación), conservo solo esos datos, los bloqueo para cualquier otro uso y los elimino cuando termina la obligación.
+- Cuenta, progreso e historial de cuestionarios: mientras exista tu cuenta.
+- Cuando solicitas la eliminación, la cuenta se desactiva de inmediato. Durante 30 días puedes restaurarla si su email estaba confirmado. Después, la cuenta se elimina junto con el progreso y el historial. Si la ley me obliga a conservar algunos datos durante más tiempo (por ejemplo, para atender una reclamación), conservo solo esos datos, los bloqueo para cualquier otro uso y los elimino cuando termina la obligación.
 - Cuentas cuyo email nunca se confirmó: se eliminan a los 7 días.
 - Códigos de confirmación: válidos durante 15 minutos. Los registros de códigos e intentos fallidos se eliminan en un plazo de 2 días.
 - Tokens de sesión: hasta 30 días o hasta que cierres sesión.
@@ -79,7 +78,7 @@ También puedes presentar una reclamación ante la Agencia Española de Protecci
 
 ## Eliminar tu cuenta
 
-En la aplicación: Perfil (Profile) → Eliminar cuenta (Delete account). Sin la aplicación: usa la página de eliminación de cuenta enlazada desde la ficha de la aplicación en Google Play, o escríbeme. Eliminar tu cuenta no cancela la suscripción de Google Play: cancélala en Google Play → Pagos y suscripciones → Suscripciones.
+En la aplicación: Perfil (Profile) → Eliminar cuenta (Delete account). Sin la aplicación: usa la página de eliminación de cuenta enlazada desde la ficha de la aplicación en Google Play, o escríbeme.
 
 ## Menores
 
@@ -91,7 +90,7 @@ La aplicación se comunica con el servidor solo mediante una conexión cifrada (
 
 ## Cambios en esta política
 
-Si cambio esta política, actualizaré la fecha de entrada en vigor indicada arriba. Te avisaré por email de los cambios importantes antes de que entren en vigor.
+Si cambio esta política, actualizaré la fecha de entrada en vigor indicada arriba. Te avisaré por email de los cambios importantes antes de que entren en vigor. Si añado funciones de pago, actualizaré antes esta política.
 
 ## Contacto
 

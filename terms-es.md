@@ -10,23 +10,13 @@ Debes tener al menos 14 años para crear una cuenta y usar la aplicación. Si la
 
 ## Tu cuenta
 
-Para jugar necesitas una cuenta. Guarda tu progreso en todos tus dispositivos y te permite comprar Premium. Indica un email real al que tengas acceso, mantén tu contraseña en secreto y no compartas tu cuenta. Eres responsable de lo que ocurra en tu cuenta, salvo que haya ocurrido por mi culpa o que no pudieras haberlo evitado razonablemente. Puedes eliminar tu cuenta en cualquier momento: Perfil (Profile) → Eliminar cuenta (Delete account).
+Para jugar necesitas una cuenta. Guarda tu progreso en todos tus dispositivos. Indica un email real al que tengas acceso, mantén tu contraseña en secreto y no compartas tu cuenta. Eres responsable de lo que ocurra en tu cuenta, salvo que haya ocurrido por mi culpa o que no pudieras haberlo evitado razonablemente. Puedes eliminar tu cuenta en cualquier momento: Perfil (Profile) → Eliminar cuenta (Delete account).
 
-## Temas gratuitos y Premium
+## Precio
 
-Algunos temas son gratuitos. La suscripción Premium desbloquea todos los demás temas y permite descargar paquetes para jugar sin conexión.
+La aplicación es gratuita. Todos los temas y funciones están disponibles sin pagar. La aplicación no tiene anuncios ni compras dentro de la aplicación.
 
-Premium se vende a través de Google Play. El precio, el periodo de facturación y la prueba gratuita, si la hay, se muestran en la aplicación y en Google Play antes de confirmar la compra. La suscripción está vinculada a la cuenta de Ready to Quiz con la que habías iniciado sesión al comprarla; inicia sesión en esa cuenta para usar Premium en otro dispositivo.
-
-La suscripción se renueva automáticamente al final de cada periodo hasta que la canceles. Puedes cancelarla en cualquier momento en Google Play → Pagos y suscripciones → Suscripciones, o desde la pantalla Perfil (Profile) de la aplicación; Premium sigue activo hasta el final del periodo pagado. Si empiezas una prueba gratuita, se te cobrará cuando termine, salvo que canceles antes. Google Play decide quién puede disfrutar de la prueba. Si el precio cambia, Google Play te avisará con antelación y podrás cancelar antes de que se aplique el nuevo precio.
-
-Eliminar tu cuenta de Ready to Quiz no cancela la suscripción. Cancélala en Google Play.
-
-## Derecho de desistimiento
-
-Si eres consumidor en la Unión Europea, puedes desistir de la suscripción Premium en un plazo de 14 días desde la compra, también si empezó con una prueba gratuita, sin necesidad de justificarlo. Para ello, envíame una declaración inequívoca por email a budagovskayae@gmail.com o solicita el reembolso en Google Play. Puedes usar el modelo de formulario de desistimiento del anexo I(B) de la Directiva 2011/83/UE, aunque no es obligatorio. Te devolveré el pago a través de Google Play en un plazo de 14 días desde que reciba tu declaración. Si pediste que Premium empezara durante el plazo de desistimiento, puedo descontar un importe proporcional al tiempo que lo hayas usado. Cuando una prueba gratuita pasa a ser una suscripción de pago, no se abre un nuevo plazo de desistimiento.
-
-Los reembolsos fuera del plazo de desistimiento los gestiona Google Play según sus políticas de reembolso. También puedes escribirme.
+Si en el futuro añado funciones de pago, actualizaré estas condiciones y te avisaré por email con al menos 30 días de antelación. El precio y las condiciones de compra, incluido tu derecho de desistimiento, se mostrarán antes de comprar, y no se te cobrará nada salvo que confirmes la compra en Google Play.
 
 ## Uso aceptable
 
@@ -45,11 +35,11 @@ Reviso las preguntas con cuidado, pero pueden contener errores. La aplicación s
 
 ## Disponibilidad y cambios
 
-Me esfuerzo por que la aplicación funcione, pero a veces puede no estar disponible, por ejemplo durante tareas de mantenimiento o por fallos. Puedo añadir, cambiar o retirar temas, preguntas y funciones, por ejemplo para corregir errores, mejorar la aplicación o por motivos legales o de licencias. Si un cambio empeora de forma importante Premium para ti, te avisaré por email con al menos 30 días de antelación; entonces podrás cancelar la suscripción y recibir el reembolso de la parte no usada del periodo pagado. Si dejo de ofrecer Premium, te devolveré la parte no usada del periodo pagado.
+Me esfuerzo por que la aplicación funcione, pero a veces puede no estar disponible, por ejemplo durante tareas de mantenimiento o por fallos. Puedo añadir, cambiar o retirar temas, preguntas y funciones, por ejemplo para corregir errores, mejorar la aplicación o por motivos legales o de licencias.
 
 ## Calidad y responsabilidad
 
-Premium debe funcionar como se describe en la aplicación y en estas condiciones. Si no es así, tienes la garantía legal de conformidad: escríbeme y corregiré el problema sin coste. Si no puedo corregirlo en un plazo razonable, puedes pedir una reducción proporcional del precio o resolver la suscripción y recibir un reembolso. En la medida en que la ley lo permita, las funciones gratuitas se ofrecen tal como están, sin compromisos adicionales.
+La aplicación es gratuita. En la medida en que la ley lo permita, se ofrece tal como está, sin compromisos adicionales. Si algo no funciona, escríbeme e intentaré corregirlo.
 
 En la medida en que la ley lo permita, no respondo de daños indirectos ni de daños causados por hechos ajenos a mi control. Nada en estas condiciones limita la responsabilidad que la ley no permite limitar, incluida la responsabilidad por dolo o culpa grave, por muerte o daños personales, ni tus derechos como consumidor.
 
@@ -59,7 +49,7 @@ Puedes dejar de usar la aplicación y eliminar tu cuenta en cualquier momento. P
 
 ## Cambios en estas condiciones
 
-Si cambio estas condiciones, actualizaré la fecha de entrada en vigor indicada arriba. Te avisaré por email de los cambios importantes al menos 30 días antes de que entren en vigor. Si no estás de acuerdo con las nuevas condiciones, puedes dejar de usar la aplicación, eliminar tu cuenta y cancelar la suscripción antes de esa fecha.
+Si cambio estas condiciones, actualizaré la fecha de entrada en vigor indicada arriba. Te avisaré por email de los cambios importantes al menos 30 días antes de que entren en vigor. Si no estás de acuerdo con las nuevas condiciones, puedes dejar de usar la aplicación y eliminar tu cuenta antes de esa fecha.
 
 ## Ley aplicable
 
